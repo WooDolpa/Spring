@@ -1,0 +1,18 @@
+logging:
+  config: classpath:logback-spring.xml
+
+spring:
+  datasource:
+    url: jdbc:mariadb://19341.synology.me:3306/springbook
+    username: jwlee
+    password: Epsltm1124!
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        use_sql_comments: true
